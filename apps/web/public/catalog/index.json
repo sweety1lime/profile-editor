@@ -1,8 +1,8 @@
 {
- "version": "794a402d5074",
+ "version": "2926ae9b0f94",
  "kinds": {
   "backgrounds": {
-   "total": 64111,
+   "total": 64119,
    "shards": [
     "backgrounds-0.json",
     "backgrounds-1.json",

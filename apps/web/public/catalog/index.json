@@ -1,8 +1,8 @@
 {
- "version": "91e52f77a25f",
+ "version": "5302867f910c",
  "kinds": {
   "backgrounds": {
-   "total": 64375,
+   "total": 64378,
    "shards": [
     "backgrounds-0.json",
     "backgrounds-1.json",
@@ -20,19 +20,19 @@
    ]
   },
   "mini": {
-   "total": 1363,
+   "total": 1365,
    "shards": [
     "mini-0.json"
    ]
   },
   "frames": {
-   "total": 2216,
+   "total": 2217,
    "shards": [
     "frames-0.json"
    ]
   },
   "avatars": {
-   "total": 3335,
+   "total": 3342,
    "shards": [
     "avatars-0.json"
    ]

@@ -1,8 +1,8 @@
 {
- "version": "436275e4d550",
+ "version": "2415ef3d2d42",
  "kinds": {
   "backgrounds": {
-   "total": 64384,
+   "total": 64486,
    "shards": [
     "backgrounds-0.json",
     "backgrounds-1.json",
@@ -20,25 +20,25 @@
    ]
   },
   "mini": {
-   "total": 1365,
+   "total": 1380,
    "shards": [
     "mini-0.json"
    ]
   },
   "frames": {
-   "total": 2217,
+   "total": 2234,
    "shards": [
     "frames-0.json"
    ]
   },
   "avatars": {
-   "total": 3342,
+   "total": 3362,
    "shards": [
     "avatars-0.json"
    ]
   },
   "profiles": {
-   "total": 130,
+   "total": 132,
    "shards": [
     "profiles-0.json"
    ]
